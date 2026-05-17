@@ -1,0 +1,1820 @@
+{
+  "municipality": "河内長野市",
+  "sourceUrl": "https://www.city.kawachinagano.lg.jp/uploaded/attachment/45441.pdf",
+  "sourceNote": "もえるごみの毎週曜日のみ。ペットボトル等は「第2・4水曜」などのため未設定（PDF参照）",
+  "districts": [
+    {
+      "id": "kng-0-あかしあ台",
+      "name": "あかしあ台",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-1-旭ヶ丘",
+      "name": "旭ヶ丘",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-2-天野町",
+      "name": "天野町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-3-天見",
+      "name": "天見",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-4-石仏",
+      "name": "石仏",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-5-石見川",
+      "name": "石見川",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-6-市町",
+      "name": "市町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-7-岩瀨",
+      "name": "岩瀨",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-8-上田町",
+      "name": "上田町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-9-上原町清崎除外",
+      "name": "上原町(清崎除外)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-10-上原西町",
+      "name": "上原西町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-11-太井",
+      "name": "太井",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-12-大矢船北・中・西・南町",
+      "name": "大矢船北・中・西・南町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-13-小塩町",
+      "name": "小塩町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-14-小山田町含新滝畑台清崎",
+      "name": "小山田町(含新滝畑台、清崎)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-15-小山田町的一部分田中平井",
+      "name": "小山田町的一部分(田中平井)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-16-小山田町的一部分寺ヶ池住宅",
+      "name": "小山田町的一部分(寺ヶ池住宅)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-17-加賀田シドニータウン除外",
+      "name": "加賀田(シドニータウン除外)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-18-加賀田的一部分シドニータウン",
+      "name": "加賀田的一部分(シドニータウン)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-19-唐久谷",
+      "name": "唐久谷",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-20-河合寺",
+      "name": "河合寺",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-21-神ガ丘",
+      "name": "神ガ丘",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-22-番除外",
+      "name": "番除外）",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-23-菊水町",
+      "name": "菊水町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-24-北青葉台",
+      "name": "北青葉台",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-25-北貴望ヶ丘パークコート除外",
+      "name": "北貴望ヶ丘(パークコート除外)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-26-北貴望ヶ丘的一部分パークコート",
+      "name": "北貴望ヶ丘的一部分(パークコート)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-27-喜多町喜多ガーデンヒル除外",
+      "name": "喜多町(喜多ガーデンヒル除外)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-28-喜多町的一部分喜多ガーデンヒル",
+      "name": "喜多町的一部分(喜多ガーデンヒル)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-29-木戸町的一部分扇山",
+      "name": "木戸町的一部分(扇山)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-30-木戸町扇山除外",
+      "name": "木戸町(扇山除外)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-31-木戸一丁目二丁目三丁目",
+      "name": "木戸一丁目、二丁目、三丁目",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-32-木戸西町一丁目・三丁目的一部分除外",
+      "name": "木戸西町（一丁目・三丁目的一部分除外）",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-33-木戶西町一丁目的一部分1番3番附近",
+      "name": "木戶西町一丁目的一部分（1番～3番附近）",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-34-木戶西町三丁目的一部分14番的一部分和15番",
+      "name": "木戶西町三丁目的一部分(14番的一部分和15番）",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-35-木戸東町",
+      "name": "木戸東町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-36-清見台",
+      "name": "清見台",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-37-桐ヶ丘",
+      "name": "桐ヶ丘",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-38-楠ヶ丘",
+      "name": "楠ヶ丘",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-39-楠町東",
+      "name": "楠町東",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-40-アメニティ長野区画整理内",
+      "name": "アメニティ長野、区画整理内",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-41-楠町西サウスコート除外",
+      "name": "楠町西(サウスコート除外)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-42-アメニティ長野区画整理",
+      "name": "アメニティ長野、区画整理",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-43-楠町西的一部分サウスコート",
+      "name": "楠町西的一部分( サウスコート)",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-44-寿町",
+      "name": "寿町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-45-小深",
+      "name": "小深",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-46-栄町",
+      "name": "栄町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            3,
+            6
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-47-栄町的一部分ガーデンヒル",
+      "name": "栄町的一部分（ガーデンヒル）",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            2,
+            5
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "kng-48-汐ノ宮町",
+      "name": "汐ノ宮町",
+      "types": [
+        {
+          "id": "burnable",
+          "label": "もえるごみ",
+          "emoji": "🔥",
+          "days": [
+            1,
+            4
+          ],
+          "enabled": true
+        },
+        {
+          "id": "non-burnable",
+          "label": "もえない・粗大",
+          "emoji": "📦",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "recycle",
+          "label": "資源（缶・びん・古紙）",
+          "emoji": "♻️",
+          "days": [],
+          "enabled": false
+        },
+        {
+          "id": "plastic",
+          "label": "プラ・ペットボトル",
+          "emoji": "🧴",
+          "days": [],
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}
